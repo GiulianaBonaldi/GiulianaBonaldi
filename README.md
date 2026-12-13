@@ -29,19 +29,9 @@
 
 <!-- REEMPLAZAR: estos proyectos pertenecen a la cuenta DataOnATangent -->
 
-**[Predicción de ocupación a partir de perfiles de citas](https://github.com/DataOnATangent/Representative_Profiles_Machine_Learning_Project)**<br/>
+**[TP - Clínica veterinaria - Vet2Go ](https://github.com/carranzarodrigo378-ops/tp-veterinaria)**<br/>
 🧠 Modelo de regresión logística sobre perfiles de OKCupid del área de San Francisco.<br/>
 🛠️ Scikit-Learn, Pandas, Statsmodels, NumPy, Matplotlib, Seaborn, SciPy<br/>
-✅ Finalizado.
-
-**[Predicción de precios de viviendas en King County](https://github.com/DataOnATangent/Kings_County_Seattle_Housing_Project)**<br/>
-🏠 Modelo de regresión lineal para el área de Seattle.<br/>
-🛠️ Scikit-Learn, Pandas, Statsmodels, NumPy, Matplotlib, Seaborn<br/>
-✅ Finalizado.
-
-**[Análisis ETL de Yelp](https://github.com/DataOnATangent/Yelp_API_ETL_Project)**<br/>
-📊 Análisis exploratorio de datos de la API de Yelp para Flatiron School.<br/>
-🛠️ Pandas, NumPy, Matplotlib, Seaborn<br/>
 ✅ Finalizado.
 
 <br>
