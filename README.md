@@ -23,7 +23,6 @@
 📅 2024 – Actualmente<br/>
 ⏳ En curso.
 
-
 <br>
 
 ## <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3l0cWxnMHdtc2lsYXV5bG9zMmQ5ZHgya3Jrdjc1Zng0a3NlbnRkbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/pGnNhScvs9Udt1WSkA/giphy.gif" width="25" alt=""> Proyectos recientes
