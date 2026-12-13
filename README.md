@@ -30,8 +30,8 @@
 <!-- REEMPLAZAR: estos proyectos pertenecen a la cuenta DataOnATangent -->
 
 **[TP - Clínica veterinaria - Vet2Go ](https://github.com/carranzarodrigo378-ops/tp-veterinaria)**<br/>
-🧠 Modelo de regresión logística sobre perfiles de OKCupid del área de San Francisco.<br/>
-🛠️ Scikit-Learn, Pandas, Statsmodels, NumPy, Matplotlib, Seaborn, SciPy<br/>
+🧠 Aplicación web para gestionar turnos, con asignación automática de veterinario y una agenda para cada profesional<br/>
+🛠️ React, Tailwind CSS, Axios, Python, JavaScript, SQLite<br/>
 ✅ Finalizado.
 
 <br>
